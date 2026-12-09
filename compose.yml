@@ -32,6 +32,9 @@ services:
             MYSQL_PASSWORD: zabbix
         networks:
             - zabbix-nt
+        ports:
+            - 10050:10050
+            - 10051:10051
 
     zabbix-web-nginx:
         image: zabbix/zabbix-web-nginx-mysql:ubuntu-latest
@@ -46,5 +49,4 @@ services:
         networks:
             - zabbix-nt
         ports:
-            - 8080:8080
-            - 10051:10051
+            - 80:8080
