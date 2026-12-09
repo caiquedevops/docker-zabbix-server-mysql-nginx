@@ -47,3 +47,4 @@ services:
             - zabbix-nt
         ports:
             - 8080:8080
+            - 10051:10051
