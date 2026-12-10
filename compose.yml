@@ -22,7 +22,7 @@ services:
             - mysql-bd:/var/lib/mysql
     
     zabbix-server:
-        image: zabbix/zabbix-server-mysql:ubuntu-latest
+        image: zabbix/zabbix-server-mysql:ubuntu-8.0.0
         init: true
         depends_on:
             - mysql
@@ -37,7 +37,7 @@ services:
             - 10051:10051
 
     zabbix-web-nginx:
-        image: zabbix/zabbix-web-nginx-mysql:ubuntu-latest
+        image: zabbix/zabbix-web-nginx-mysql:ubuntu-8.0.0
         depends_on:
             - mysql
         environment:
