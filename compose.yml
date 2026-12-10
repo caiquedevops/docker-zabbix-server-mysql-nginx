@@ -1,3 +1,7 @@
+# Name para fixar os nomes dos volumes e networks do docker. Mesmo em outra pasta, os containers usarão os mesmo volumes e nt.
+
+name: zabbix_docker
+
 # Criação da Network para os containers
 networks:
     zabbix-nt:
