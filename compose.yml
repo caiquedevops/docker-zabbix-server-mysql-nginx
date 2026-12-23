@@ -24,6 +24,7 @@ services:
             - zabbix-nt
         volumes:
             - mysql-bd:/var/lib/mysql
+        restart: unless-stopped
     
     zabbix-server:
         image: zabbix/zabbix-server-mysql:ubuntu-8.0.0
@@ -39,6 +40,7 @@ services:
         ports:
             - 10050:10050
             - 10051:10051
+        restart: unless-stopped
 
     zabbix-web-nginx:
         image: zabbix/zabbix-web-nginx-mysql:ubuntu-8.0.0
@@ -54,3 +56,4 @@ services:
             - zabbix-nt
         ports:
             - 80:8080
+        restart: unless-stopped
